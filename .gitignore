@@ -1,0 +1,10 @@
+# keep modules out (they live in aws-cloud-modules)
+modules/
+
+# Terraform local and sensitive files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+tfplan*
+crash.log
