@@ -1,5 +1,5 @@
 terraform {
-  # 1.10+ is needed for S3 native state locking (use_lockfile in backend.hcl).
+  # 1.10+ is needed for S3 native  state locking (use_lockfile in backend.hcl).
   required_version = ">= 1.10.0"
 
   required_providers {
